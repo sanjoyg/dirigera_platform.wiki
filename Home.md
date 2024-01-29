@@ -27,7 +27,7 @@ Here is how it looks
 
 1. After you have downloaded the integration from HACS and go to Setting -> Integration -> ADD INTEGRATION to add the dirigera integration, the following screen will come up
 
-![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/config-hub-setup-complete-mock.png)
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/config-ip-details.png)
 
 To test the integration, enter the IP as "mock"
 
