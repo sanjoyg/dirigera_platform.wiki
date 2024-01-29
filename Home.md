@@ -27,6 +27,21 @@ Here is how it looks
 
 1. After you have downloaded the integration from HACS and go to Setting -> Integration -> ADD INTEGRATION to add the dirigera integration, the following screen will come up
 
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/config-hub-setup-complete-mock.png)
+
+To test the integration, enter the IP as "mock"
+
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/config-mock.png)
+
+The integration would prompt to press the action button on the hub
+
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/config-press-action.png)
+
+Since this is mock, we would get a success message
+
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/config-hub-setup-complete-mock.png)
+
+Once this is complete you would see two bulbs and two outlets appearing.
 
 
 
