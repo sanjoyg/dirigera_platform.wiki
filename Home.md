@@ -20,6 +20,14 @@ This custom components help integrating HomeAssistant with the new IKEA Dirigera
     b. Outlets
 
 ## Testing installation with mock
-1. If you enter the IP as "mock" then mock bulbs and outlet will be adedd.
+1. If you enter the IP as "mock" then mock bulbs and outlet will be added.
 2. Once you verify that the bulbs and outlets are added feel free to delete the integration
+
+Here is how it looks
+
+1. After you have downloaded the integration from HACS and go to Setting -> Integration -> ADD INTEGRATION to add the dirigera integration, the following screen will come up
+
+
+
+
 
