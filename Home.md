@@ -43,6 +43,9 @@ Since this is mock, we would get a success message
 
 Once this is complete you would see two bulbs and two outlets appearing.
 
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/mock-lights.png)
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/mock-outlets.png)
+
 
 
 
