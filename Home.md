@@ -46,6 +46,15 @@ Once this is complete you would see two bulbs and two outlets appearing.
 ![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/mock-lights.png)
 ![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/mock-outlets.png)
 
+## Raising Issue
+
+Now I dont have access to all sensors, hence what will be useful is when you raise an issue also supply to the JSON that the hub returns.
+To get the JSON do the following
+
+* Go to Developer -> Service and invoke dirigera_platform.dump_data without any parameters
+* Look at the HASS log which would have the JSON. 
+* If you see any platform errors include that as well
+
 
 
 
