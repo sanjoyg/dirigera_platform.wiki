@@ -7,8 +7,9 @@ Supports
 * Open/Close Sensors
 * Motion Sensor
 * Environment Sensor
-* Blinds         [ Experimental -  Need help with JSON dump ]
-* STYRBAR Remote [ Experimental - Need help with JSON dump]
+* Blinds         
+* STYRBAR Remote 
+* AirPurifier
 
 ## Pre-requisite
 1. Identify the IP of the gateway - Usually looking at the client list in your home router interface will give that.
@@ -25,8 +26,14 @@ Supports
 2. Once you get the screen requesting to press the action button, physically press the button once and then click on submit
 
 3. If the IP is right and action button has been pressed, then the integration will be added and all devices registed will be shows. At this time the following device types are supported
-    a. Lights
-    b. Outlets
+* Lights
+* Outlets
+* Open/Close Sensors
+* Motion Sensor
+* Environment Sensor
+* Blinds         
+* STYRBAR Remote 
+* AirPurifier
 
 ## Testing installation with mock
 1. If you enter the IP as "mock" then mock bulbs and outlet will be added.
