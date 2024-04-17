@@ -3,7 +3,7 @@
 
 1. Step 1 - Click on "Settings" in the side bar, from the main-page click on the integration link
 
-![](screenshots/settings-deviceandservices.png)
+![](https://github.com/sanjoyg/dirigera_platform/blob/main/screenshots/settings-deviceandservices.png)
 
 2. Step 2 - Locate the Dirigera Integration and click on it
 
