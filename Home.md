@@ -11,6 +11,7 @@ Supports
 * STYRBAR Remote 
 * AirPurifier
 * STARKVIND AirPurifier
+* BADRING Water Leak sensor:
 
 ## Pre-requisite
 1. Identify the IP of the gateway - Usually looking at the client list in your home router interface will give that.
