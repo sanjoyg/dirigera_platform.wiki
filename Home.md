@@ -27,15 +27,7 @@ Supports
 
 2. Once you get the screen requesting to press the action button, physically press the button once and then click on submit
 
-3. If the IP is right and action button has been pressed, then the integration will be added and all devices registed will be shows. At this time the following device types are supported
-* Lights
-* Outlets
-* Open/Close Sensors
-* Motion Sensor
-* Environment Sensor
-* Blinds         
-* STYRBAR Remote 
-* AirPurifier
+3. If the IP is right and action button has been pressed, then the integration will be added and all devices registed will be shows. 
 
 ## Testing installation with mock
 1. If you enter the IP as "mock" then mock bulbs and outlet will be added.
